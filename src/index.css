@@ -1,1 +1,20 @@
 @import "tailwindcss";
+
+/* *{
+    border: .1rem solid red ;
+}  */
+
+
+
+@media (min-width: 1000px) and (max-width: 1410px) {
+  .category-wrap {
+    margin-top: 200px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1000px) {
+  .category-wrap {
+    margin-top: 150px;
+  }
+}
+
